@@ -76,7 +76,7 @@ As teclas são as padrão e podem ser trocadas nas configurações.
 | Botão do meio | marcar local | `O` | contorno dos aliados |
 | `G` | treino | `F1` | skins |
 | `N` | roda de danças (segurar) | `F2` | caixas |
-| `Y` (segurar) | roda de sprays | `F5` | painel de danças |
+| `K` | pichar (toque) e roda de sprays (segurar) | `F5` | painel de danças |
 
 ### Jogador
 
@@ -84,7 +84,7 @@ As teclas são as padrão e podem ser trocadas nas configurações.
 
 ## Como jogar
 
-1. Inscreva-se no campeonato pelo [Discord](https://discord.gg/boltcompetitive).
+1. Inscreva-se no campeonato pelo [Discord](https://discord.gg/boltgg).
 2. Pague o PIX, se o campeonato for pago, e crie a tag do seu time.
 3. Marque os jogadores do seu time no canal indicado.
 4. Deixe a Steam e o Discord abertos e entre pelo FiveM.
